@@ -2,9 +2,11 @@
 Architecture Infrastructure Hybride Zero Trust complète déployée sur 8 Go de RAM : Active Directory, Entra ID, Entra Cloud Sync, PIM, Accès Conditionnel, Intune MDM et Defender XDR.
 # Architecture Hybride Zero Trust - Microsoft Entra ID, PIM, Intune et Defender XDR
 
-![Environnement](https://shields.io)
-![Sécurité](https://shields.io)
-![Certifications](https://shields.io)
+![Environnement](https://img.shields.io/badge/Environnement-Hybride_AD_%26_Entra_ID-0078D4?style=flat-square)
+![Sécurité](https://img.shields.io/badge/Sécurité-Zero_Trust_%7C_PIM_%7C_Defender-107C10?style=flat-square)
+![Certifications](https://img.shields.io/badge/Certifications-AZ--104_%7C_SC--500_%7C_SC--300_%7C_SC--200_%7C_SC--100-5C2D91?style=flat-square)
+
+
 
 Ce dépôt documente la conception, le déploiement chronologique et la validation de bout en bout d'une **infrastructure hybride Zero Trust** réalisée sur une station de travail physique contrainte à **8 Go de RAM** (Intel Core i5-8365U, SSD 238 Go) grâce à une optimisation fine des ressources sous VMware Workstation Pro.
 
