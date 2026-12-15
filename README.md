@@ -12,7 +12,7 @@ Ce dépôt documente la conception, le déploiement chronologique et la validati
 
 ## 📄 Documentation technique complète
 
-👉 **[Télécharger ou consulter le guide complet (PDF - v5.0)](Documentation_Complete_Lab_Hybride_ZeroTrust_v5.0_a2iRMP.pdf)**  
+👉 **[Télécharger ou consulter le guide complet (PDF - v5.0)](Documentation_Complete_Lab_Hybride_ZeroTrust_v5.0.pdf)**  
 *Guide chronologique reproductible incluant le schéma logique d'architecture, les scripts PowerShell sécurisés (sans exposition de mots de passe), les configurations pas à pas et 10 captures d'écran de validation.*
 
 ---
@@ -75,4 +75,4 @@ L'infrastructure repose sur un réseau virtuel isolé VMware NAT (`VMnet8` - `17
 
 ## Auteur
 
-**Emmanuel Djouffa** - Analyste TI| Administrateur Systèmes Cloud (Azure, M365) et GIA / IAM
+**Emmanuel Djouffa** - Analyste TI | Administrateur Systèmes Cloud (Azure, M365) et GIA / IAM
